@@ -1,12 +1,319 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Profile Website</title>
+
+    <title>Pavithra | Developer Portfolio</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js" defer></script>
 </head>
+
 <body>
-    <h1>Welcome to My Profile Website</h1>
-    <p>This is my first internship task.</p>
+
+    <!-- Navigation Bar -->
+<header>
+    <nav>
+        <a href="#home" class="logo">Pavithra.</a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            <i data-lucide="menu"></i>
+        </button>
+
+        <ul id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="greeting">HELLO, I'M</p>
+
+        <h1>Pavithra</h1>
+
+        <h2>Aspiring Full Stack Developer</h2>
+
+        <p class="hero-description">
+            I am an Electronics and Communication Engineering (ECE) student with a strong passion for software development and technology. 
+            I enjoy designing and developing practical applications, exploring new technologies, and turning ideas into functional solutions.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn-primary">
+                View My Projects
+            </a>
+
+            <a href="#contact" class="btn-secondary">
+                Contact Me
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="images/profile.jpeg"
+             alt="Profile photo">
+    </div>
+
+</section>
+
+
+        
+<section id="about" class="about">
+
+    <div class="about-heading">
+        <p class="section-label">GET TO KNOW ME</p>
+        <h2>About Me</h2>
+        <p class="about-intro">
+            A little about my education, interests and learning journey.
+        </p>
+    </div>
+
+    <div class="about-grid">
+
+        <!-- Education Card -->
+        <div class="about-card education-card">
+            <h3>Education</h3>
+            <h4>Electronics and Communication Engineering</h4>
+            <p>
+                III Year Student at Government College of Engineering,
+                Tirunelveli.
+            </p>
+        </div>
+
+        <!-- Interests Card -->
+        <div class="about-card interest-card">
+            <h3>My Interests</h3>
+            <p>
+                I am interested in software development,
+                web technologies and Java backend development.
+            </p>
+        </div>
+
+        <!-- Learning Goals Card -->
+        <div class="about-card goals-card">
+            <h3>Current Learning Goals</h3>
+            <p>
+                Strengthening my Java, MySQL, backend development
+                and problem-solving skills through practical projects.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="skills" class="skills">
+
+    <div class="skills-heading">
+        <p class="section-label">WHAT I KNOW</p>
+        <h2>My Skills</h2>
+        <p>Technical knowledge and personal strengths.</p>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>Programming Languages</h3>
+            <div class="skill-tags">
+                <span>Java</span>
+                <span>JavaScript</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>Frontend Development</h3>
+            <div class="skill-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>React.js</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>Backend Development</h3>
+            <div class="skill-tags">
+                <span>Node.js</span>
+                <span>Express.js</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>Professional & Personal Skills</h3>
+            <div class="skill-tags">
+                <span>Problem Solving</span>
+                <span>Teamwork</span>
+                <span>Communication</span>
+            
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="projects" class="projects">
+
+    <div class="projects-heading">
+        <p class="section-label">MY WORK</p>
+        <h2>Featured Projects</h2>
+        <p>Some projects I've worked on during my learning journey.</p>
+    </div>
+
+    <div class="projects-grid">
+
+        <!-- Project 1: SkillSwap -->
+        <article class="project-card">
+            <p class="project-number">01</p>
+            <h3>SkillSwap</h3>
+            <h4>Collaborative Skill Exchange Platform</h4>
+
+            <p>
+                A web platform where users can connect to teach
+                and learn skills from one another. Integrated
+                authentication and real-time chat functionality.
+            </p>
+
+            <div class="project-tech">
+                <span>React.js</span>
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>MySQL</span>
+                <span>Firebase</span>
+            </div>
+            <div class="project-links">
+    <a href="https://skillswap-1-amri.onrender.com"
+       target="_blank" rel="noopener noreferrer">
+        Live Demo
+    </a>
+
+    <a href="https://github.com/pavithra192837-eng/SkillSwap"
+       target="_blank" rel="noopener noreferrer">
+        GitHub
+    </a>
+</div>
+        </article>
+
+        <!-- Project 2: LearnMate -->
+        <article class="project-card">
+            <p class="project-number">02</p>
+            <h3>LearnMate</h3>
+            <h4>Focused Learning & Collaboration Platform</h4>
+
+            <p>
+                A mobile learning platform designed to help
+                students stay focused, manage study materials
+                and collaborate in real time.
+            </p>
+
+            <div class="project-tech">
+                <span>React Native</span>
+                <span>JavaScript</span>
+                <span>Firebase</span>
+                <span>Expo</span>
+            </div>
+        </article>
+
+        <!-- Project 3: Blind Assist -->
+        <article class="project-card">
+            <p class="project-number">03</p>
+            <h3>Blind Assist Smart Glasses</h3>
+            <h4>AI-Based Assistive Navigation System</h4>
+
+            <p>
+                An AI-based assistive system that identifies
+                obstacles and provides real-time voice guidance
+                to support visually impaired people.
+            </p>
+
+            <div class="project-tech">
+                <span>Raspberry Pi 4</span>
+                <span>YOLOv5</span>
+                <span>MiDaS</span>
+                <span>VL53L0X</span>
+            </div>
+            
+        </article>
+
+    </div>
+
+</section>
+
+        
+<section id="contact" class="contact">
+
+    <div class="contact-heading">
+        <p class="section-label">GET IN TOUCH</p>
+        <h2>Contact Me</h2>
+    </div>
+
+    <div class="contact-card">
+
+        <div class="contact-info">
+            <h3>Let's Connect</h3>
+
+            <p>
+                I am always interested in learning,
+                collaborating and exploring new opportunities.
+            </p>
+
+            <a href="mailto:pavithra192837@gmail.com">
+                <i data-lucide="mail"></i>
+                Email: pavithra192837@gmail.com
+            </a>
+
+            <a href="https://www.linkedin.com/in/pavithra-rajaraman-085b2b30a/"
+               target="_blank" rel="noopener noreferrer">
+                <i data-lucide="briefcase-business"></i>
+                LinkedIn
+            </a>
+
+            <a href="https://github.com/pavithra192837-eng"
+               target="_blank" rel="noopener noreferrer">
+                <i data-lucide="github"></i>
+                GitHub
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<button id="backToTop" class="back-to-top">
+    Back to Top
+</button>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer"> 
+        <p>&copy; 2026 Pavithra. All Rights Reserved.</p>
+    </footer>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+    lucide.createIcons();
+</script>
 </body>
 </html>
